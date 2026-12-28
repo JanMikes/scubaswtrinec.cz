@@ -11,6 +11,8 @@ permissions:
     contents: read
 
 env:
+    # The CI image loads Xdebug; nothing here debugs or collects coverage, and it slows every PHP call.
+    XDEBUG_MODE: 'off'
     DATABASE_HOST: mariadb
     DATABASE_PORT: 3306
     DATABASE_USER: root
